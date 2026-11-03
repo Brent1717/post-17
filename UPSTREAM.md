@@ -28,3 +28,7 @@ Manual deployment and verification requirements are documented in docs/POSTVOICE
 ## Neutral dashboard backgrounds
 
 Dark app and authentication surfaces use PostVoice-owned neutral canvas/surface tokens in apps/frontend/src/app/postvoice/tokens.scss. The upstream colors.scss maps --new-bgColor, --new-bgColorInner and legacy --color-primary to these tokens; preserve those mappings during merges. The admin toolbar in components/layout/impersonate.tsx uses the existing theme surface and text utilities instead of the green action colour. These small presentation edits add limited merge overlap; dashboard components continue using existing semantic utilities. Brand green remains available for actions and identity.
+
+## Public post preview branding
+
+The upstream preview route apps/frontend/src/app/(app)/(preview)/p/[id]/page.tsx uses the shared PostVoiceLogo wordmark instead of a separate icon and inline Postiz SVG. Preserve this component when merging preview header updates. This small presentation change adds limited merge overlap and reuses the PostVoice-owned branding component and existing theme-aware assets.
