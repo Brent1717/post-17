@@ -32,3 +32,7 @@ Dark app and authentication surfaces use PostVoice-owned neutral canvas/surface 
 ## Public post preview branding
 
 The upstream preview route apps/frontend/src/app/(app)/(preview)/p/[id]/page.tsx uses the shared PostVoiceLogo wordmark instead of a separate icon and inline Postiz SVG. Preserve this component when merging preview header updates. This small presentation change adds limited merge overlap and reuses the PostVoice-owned branding component and existing theme-aware assets.
+
+## Dashboard Chrome extension button
+
+The upstream dashboard layout apps/frontend/src/components/new-layout/layout.component.tsx omits the ChromeExtensionComponent import and rendering because PostVoice does not offer a Chrome extension. There is no independent extension visibility setting; removing the dashboard entry is the smallest isolated change. Preserve this omission when merging upstream header updates. This adds limited merge overlap in the layout and leaves publishing integrations unchanged.
